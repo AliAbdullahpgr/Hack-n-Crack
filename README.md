@@ -1,5 +1,7 @@
 # Hash & Crack
 
+**Live:** https://hack-n-crack.vercel.app
+
 Hands-on hashing and attack modeling labs built with Next.js. The app guides learners through hashing algorithms, salting, rainbow table concepts, and basic attack cost estimation with interactive UI panels.
 
 ## Features
