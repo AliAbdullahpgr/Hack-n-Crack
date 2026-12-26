@@ -10,9 +10,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Manrope', 'system-ui', 'sans-serif'],
-        headline: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
-        code: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        body: ['var(--font-body)', 'system-ui', 'sans-serif'],
+        headline: ['var(--font-headline)', 'system-ui', 'sans-serif'],
+        code: ['var(--font-code)', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       colors: {
         background: 'hsl(var(--background))',

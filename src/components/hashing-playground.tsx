@@ -401,7 +401,7 @@ export function HashingPlayground() {
           )}
           {!useSalt && needsSalt && (
             <p className="text-xs text-muted-foreground">
-              {selectedAlgorithm} always uses a built-in salt even when "Add Salt" is off.
+              {selectedAlgorithm} always uses a built-in salt even when Add Salt is off.
             </p>
           )}
 
