@@ -12,6 +12,10 @@
 
 # testing
 /coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
 
 # next.js
 /.next/
@@ -22,7 +26,11 @@
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+*.swp
+.idea/
+.vscode/
 
 # debug
 npm-debug.log*
@@ -37,8 +45,13 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# genkit
 .genkit/*
-.env*
+
+# env files
+.env
+.env.*
+!.env.example
 
 # firebase
 firebase-debug.log

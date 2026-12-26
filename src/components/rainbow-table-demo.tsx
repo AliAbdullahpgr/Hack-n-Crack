@@ -157,7 +157,7 @@ export function RainbowTableDemo() {
               <ShieldAlert className="h-4 w-4 text-primary" />
               <AlertTitle className="text-primary">How this works</AlertTitle>
               <AlertDescription>
-                This demo uses a small "rainbow table" for common passwords. If the hash you enter is in our table, we can instantly find the original password. This is why weak, unsalted hashes like MD5 are insecure.
+                This demo uses a small rainbow table for common passwords. If the hash you enter is in our table, we can instantly find the original password. This is why weak, unsalted hashes like MD5 are insecure.
               </AlertDescription>
             </Alert>
           </CardContent>
@@ -169,7 +169,7 @@ export function RainbowTableDemo() {
               Example Rainbow Table
             </CardTitle>
             <CardDescription>
-              A tiny sample of what an attacker's table might look like for MD5. Click a row to load it.
+              A tiny sample of what an attacker table might look like for MD5. Click a row to load it.
             </CardDescription>
           </CardHeader>
           <CardContent>
